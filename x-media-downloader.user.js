@@ -1,11 +1,15 @@
 // ==UserScript==
 // @name         X (Twitter) 动态图与视频下载器 (支持转 GIF)
 // @name:en      X (Twitter) Video & GIF Downloader (with MP4 to GIF)
-// @namespace    https://github.com/get-x-media
+// @namespace    https://github.com/EnkanSakura/get-x-media
 // @version      1.0.0
 // @description  获取并下载 Twitter / X 上的动态图与视频，内置纯前端 GIF89a 编码器，支持将动态图及短视频一键转换为真实 .gif 文件，支持多分辨率选择与自定义转换参数。
 // @description:en Fetch and download videos and animated GIFs from X (Twitter), with built-in client-side MP4-to-GIF converter and multi-resolution selection.
-// @author       get-x-media
+// @author       EnkanSakura
+// @homepageURL  https://github.com/EnkanSakura/get-x-media
+// @supportURL   https://github.com/EnkanSakura/get-x-media/issues
+// @updateURL    https://raw.githubusercontent.com/EnkanSakura/get-x-media/main/x-media-downloader.user.js
+// @downloadURL  https://raw.githubusercontent.com/EnkanSakura/get-x-media/main/x-media-downloader.user.js
 // @match        https://x.com/*
 // @match        https://twitter.com/*
 // @match        https://mobile.x.com/*

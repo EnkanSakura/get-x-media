@@ -10,10 +10,13 @@
 
 ## 安装方法
 
-1. 在浏览器安装 [Tampermonkey](https://www.tampermonkey.net/)（或 Violentmonkey / ScriptCat）扩展。
-2. 点击 Tampermonkey 图标 → **添加新脚本**（Create a new script）。
-3. 将本项目中的 [x-media-downloader.user.js](./x-media-downloader.user.js) 完整代码复制粘贴进去并保存 (`Ctrl + S`)。
-4. 打开或刷新 `https://x.com` / `https://twitter.com` 即可使用。
+1. 先在浏览器安装脚本管理器扩展：[Tampermonkey](https://www.tampermonkey.net/)（或 [Violentmonkey](https://violentmonkey.github.io/) / [ScriptCat](https://docs.scriptcat.org/)）。
+2. 点击下方任一安装链接，脚本管理器会自动识别 `.user.js` 后缀并弹出安装界面，点击 **安装** 即可（支持后续自动更新）：
+   - **GitHub Raw（官方源）**：[点击一键安装](https://raw.githubusercontent.com/EnkanSakura/get-x-media/main/x-media-downloader.user.js)
+   - **jsDelivr CDN（国内推荐）**：[点击一键安装](https://cdn.jsdelivr.net/gh/EnkanSakura/get-x-media@main/x-media-downloader.user.js)
+3. 安装完成后，打开或刷新 `https://x.com` / `https://twitter.com` 即可使用。
+
+> **本地离线安装（无需网络/无需复制代码）**：若你已克隆本仓库或直接下载了 [x-media-downloader.user.js](./x-media-downloader.user.js)，可在 Tampermonkey「管理面板 → 实用工具 → 从文件导入」中直接选择该文件完成安装。
 
 ## 使用说明
 
